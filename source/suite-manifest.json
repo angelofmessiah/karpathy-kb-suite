@@ -1,0 +1,18 @@
+{
+  "suite_name": "karpathy-kb-suite",
+  "version": "0.1.0",
+  "skills": {
+    "build-karpathy-kb": {
+      "description": "Bootstrap or adopt a project into a Karpathy-style knowledge base. Use when a repository needs doc discovery, KB scaffolding, companion skill installation, wrapper instruction updates, or a one-time migration from traditional docs into doc/raw and doc/wiki.",
+      "display_name": "Build Karpathy KB",
+      "short_description": "Bootstrap or adopt a project KB.",
+      "default_prompt": "Use $build-karpathy-kb to bootstrap this project into the Karpathy-style knowledge base layout."
+    },
+    "kb-compile": {
+      "description": "Compile the Karpathy-style raw knowledge tree under doc/raw into doc/wiki and doc/meta. Use when raw knowledge changed, _recent.md says a recompile is needed, or the compiled wiki is missing or stale.",
+      "display_name": "KB Compile",
+      "short_description": "Compile raw knowledge into wiki pages.",
+      "default_prompt": "Use $kb-compile to refresh the compiled wiki from the current doc/raw knowledge."
+    }
+  }
+}
