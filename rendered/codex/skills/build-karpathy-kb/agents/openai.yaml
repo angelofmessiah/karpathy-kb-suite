@@ -1,0 +1,7 @@
+interface:
+  display_name: "Build Karpathy KB"
+  short_description: "Bootstrap or adopt a project KB."
+  default_prompt: "Use $build-karpathy-kb to bootstrap this project into the Karpathy-style knowledge base layout."
+
+policy:
+  allow_implicit_invocation: true

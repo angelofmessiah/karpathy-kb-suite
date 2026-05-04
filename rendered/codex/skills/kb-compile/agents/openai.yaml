@@ -1,0 +1,7 @@
+interface:
+  display_name: "KB Compile"
+  short_description: "Compile raw knowledge into wiki pages."
+  default_prompt: "Use $kb-compile to refresh the compiled wiki from the current doc/raw knowledge."
+
+policy:
+  allow_implicit_invocation: true
